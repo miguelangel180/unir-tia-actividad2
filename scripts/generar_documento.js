@@ -2,6 +2,9 @@ const fs = require('fs');
 const d = require('docx');
 const {Document, Packer, Paragraph, TextRun, HeadingLevel, ImageRun, Table, TableRow, TableCell, WidthType, ShadingType, AlignmentType, LevelFormat, PageBreak, BorderStyle, Footer, PageNumber} = d;
 const P = (t, o={}) => new Paragraph({alignment: AlignmentType.JUSTIFIED, spacing:{after:120, line:300}, ...o, children: Array.isArray(t)? t : [new TextRun(t)]});
+const PA = (t) => new Paragraph({alignment: AlignmentType.JUSTIFIED, spacing:{after:120, line:360}, children: Array.isArray(t)? t : [new TextRun({text:t, size:24})]});
+const T12 = t => new TextRun({text:t, size:24});
+const B12 = t => new TextRun({text:t, size:24, bold:true});
 const B = t => new TextRun({text:t, bold:true});
 const T = t => new TextRun(t);
 const H1 = t => new Paragraph({heading: HeadingLevel.HEADING_1, children:[new TextRun(t)]});
@@ -64,7 +67,7 @@ const children = [
   new Paragraph({children:[new PageBreak()]}),
 
   H1('1. Introducción y objetivo'),
-  P('El dataset causeofdeath.csv recoge, a nivel mundial y para el año 2017, el porcentaje de muertes atribuido a cada causa de fallecimiento y la variación porcentual anual del número de muertes por cada causa entre 2010 y 2017. La actividad pide dos tareas:'),
+  P('El dataset causeofdeath.csv (disponible en https://yusef.es/dataset/causeofdeath.csv) recoge, a nivel mundial y para el año 2017, el porcentaje de muertes atribuido a cada causa de fallecimiento y la variación porcentual anual del número de muertes por cada causa entre 2010 y 2017. La actividad pide dos tareas:'),
   LI([B('Estructurar y preparar los datos'), T(' para su visualización (apartado 2).')]),
   LI([B('Elaborar una visualización'), T(' que permita identificar el ranking de causas por porcentaje de muertes y si cada causa está en aumento o en descenso (apartado 3). Como valor añadido, se incluye un análisis de las causas que más aumentan y disminuyen (apartado 3.3).')]),
   P('El enunciado insiste en que la visualización no represente datos distorsionados. Por eso todo el tratamiento se ha hecho con un script reproducible en Python (pandas) que valida los datos en cada paso. El código está disponible en el repositorio github.com/miguelangel180/unir-tia-actividad2.'),
@@ -134,14 +137,14 @@ const children = [
   new Paragraph({children:[new PageBreak()]}),
   H1('Anexo. Declaración de uso de IA generativa'),
   H2('1. Definición del problema y papel de la IA'),
-  P('La actividad consistía en preparar el dataset causeofdeath.csv y diseñar una visualización del ranking de causas de muerte y de su tendencia sin distorsionar los valores. He utilizado Claude (Anthropic, modelo Opus 5.5) como asistente en tres tareas: (a) revisar la calidad de los datos y detectar problemas de formato, (b) escribir el código en Python (pandas y matplotlib) para limpiar los datos y generar el gráfico, y (c) redactar una primera versión de este documento.'),
+  PA('La actividad consistía en preparar el dataset causeofdeath.csv y diseñar una visualización del ranking de causas de muerte y de su tendencia sin distorsionar los valores. He utilizado Claude (Anthropic, modelo Opus 5.5) como asistente en tres tareas: (a) revisar la calidad de los datos y detectar problemas de formato, (b) escribir el código en Python (pandas y matplotlib) para limpiar los datos y generar el gráfico, y (c) redactar una primera versión de este documento.'),
   H2('2. Integración de la IA en el trabajo final'),
-  P('El trabajo se hizo por fases, siguiendo el orden del enunciado. La IA detectó que el contenido era coherente, pero que el formato del CSV (separador «;», coma decimal, notación científica, BOM y formato largo) podía distorsionar la visualización. Sobre su propuesta se tomaron varias decisiones: excluir las 36 causas sin muertes, mantener los nombres originales en inglés, rotular la variación como tasa anual media, limitar el gráfico a las 20 primeras causas indicando cuánto suman las restantes y separar las dos medidas en paneles con escalas propias. Los valores representados se contrastaron con el fichero original y la IA no aportó fuentes externas: todos los datos proceden del dataset de la asignatura.'),
-  P([new TextRun({text:'[Completa aquí con tu propia valoración crítica: qué aportó la IA, qué limitaciones viste y qué cambiarías.]', color:'C00000'})]),
+  PA('El trabajo se hizo por fases, siguiendo el orden del enunciado. La IA detectó que el contenido era coherente, pero que el formato del CSV (separador «;», coma decimal, notación científica, BOM y formato largo) podía distorsionar la visualización. Sobre su propuesta se tomaron varias decisiones: excluir las 36 causas sin muertes, mantener los nombres originales en inglés, rotular la variación como tasa anual media, limitar el gráfico a las 20 primeras causas indicando cuánto suman las restantes y separar las dos medidas en paneles con escalas propias. Los valores representados se contrastaron con el fichero original y la IA no aportó fuentes externas: todos los datos proceden del dataset de la asignatura.'),
+  PA([new TextRun({size:24, text:'[Completa aquí con tu propia valoración crítica: qué aportó la IA, qué limitaciones viste y qué cambiarías.]', color:'C00000'})]),
   H2('3. Evidencia del proceso de uso de la IA'),
-  P([T('Enlace a la conversación completa: '), new TextRun({text:'[PEGAR ENLACE O CAPTURAS DE PANTALLA]', color:'C00000'})]),
-  P('El código y su historial de cambios están en github.com/miguelangel180/unir-tia-actividad2.'),
-  P([B('Referencia: '), T('Anthropic. (2026). Claude (versión Opus 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai')]),
+  PA([T12('Enlace a la conversación completa: '), new TextRun({size:24, text:'[PEGAR ENLACE O CAPTURAS DE PANTALLA]', color:'C00000'})]),
+  PA('El código y su historial de cambios están en github.com/miguelangel180/unir-tia-actividad2.'),
+  PA([B12('Referencia: '), T12('Anthropic. (2026). Claude (versión Opus 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai')]),
 ];
 
 const doc = new Document({
