@@ -1,0 +1,134 @@
+ranking,causa,pct_muertes_2017,variacion_anual_2010_2017,tendencia
+1,Ischemic heart disease,15.9626659,0.3884185,Aumento
+2,Stroke,11.0237083,-0.6986486,Descenso
+3,Chronic obstructive pulmonary disease,5.7159165,-0.654463,Descenso
+4,Lower respiratory infections,4.5733648,-2.1149644,Descenso
+5,Alzheimer's disease and other dementias,4.4947927,2.4707331,Aumento
+6,"Tracheal, bronchus, and lung cancer",3.3658852,0.9495951,Aumento
+7,Neonatal disorders,3.1883669,-3.3578981,Descenso
+8,Diarrheal diseases,2.805331,-1.9358474,Descenso
+9,Diabetes mellitus,2.4485445,0.902093,Aumento
+10,Cirrhosis and other chronic liver diseases,2.3645461,-0.1088756,Descenso
+11,Road injuries,2.2219143,-1.0375795,Descenso
+12,Chronic kidney disease,2.1988669,1.7414779,Aumento
+13,Tuberculosis,2.1157376,-3.2548776,Descenso
+14,HIV/AIDS,1.7061125,-4.5662897,Descenso
+15,Hypertensive heart disease,1.654605,2.4205067,Aumento
+16,Colon and rectum cancer,1.6016364,0.9331637,Aumento
+17,Stomach cancer,1.5461214,-1.4427292,Descenso
+18,Liver cancer,1.4646817,-0.0299092,Descenso
+19,Self-harm,1.4189188,-1.5167672,Descenso
+20,Falls,1.2436616,0.8766794,Aumento
+21,Malaria,1.107834,-4.5183258,Descenso
+22,Breast cancer,1.0932407,0.6460104,Aumento
+23,Congenital birth defects,1.0454063,-2.5542925,Descenso
+24,Asthma,0.8849055,-1.6235636,Descenso
+25,Pancreatic cancer,0.7884183,2.1849975,Aumento
+26,Esophageal cancer,0.7792472,-1.6713527,Descenso
+27,Prostate cancer,0.7434264,1.1418227,Aumento
+28,Interpersonal violence,0.7245421,-1.7668332,Descenso
+29,Cardiomyopathy and myocarditis,0.6587431,-1.0274713,Descenso
+30,Other cardiovascular and circulatory diseases,0.6446419,0.3404575,Aumento
+31,Other malignant neoplasms,0.6426706,1.8969038,Aumento
+32,Leukemia,0.621293,-0.180419,Descenso
+33,Parkinson's disease,0.608877,2.1429899,Aumento
+34,Drowning,0.5276737,-3.521056,Descenso
+35,Upper digestive system diseases,0.5221383,-2.1066596,Descenso
+36,Meningitis,0.5148122,-3.7392192,Descenso
+37,Atrial fibrillation and flutter,0.5134375,2.5084056,Aumento
+38,Rheumatic heart disease,0.510349,-1.7482948,Descenso
+39,Urinary diseases and male infertility,0.4847418,1.6999724,Aumento
+40,Cervical cancer,0.4641428,-0.3746792,Descenso
+41,Non-Hodgkin lymphoma,0.444425,1.1960165,Aumento
+42,Brain and nervous system cancer,0.4417517,0.773168,Aumento
+43,Paralytic ileus and intestinal obstruction,0.4298632,0.5153418,Aumento
+44,Protein-energy malnutrition,0.4142785,-3.4519061,Descenso
+45,Bladder cancer,0.35132,0.7628679,Aumento
+46,Lip and oral cavity cancer,0.3462202,1.7430735,Aumento
+47,Maternal disorders,0.3461065,-3.1809767,Descenso
+48,Alcohol use disorders,0.3305613,-3.098691,Descenso
+49,Ovarian cancer,0.314559,0.7759061,Aumento
+50,Gallbladder and biliary tract cancer,0.3109719,0.8886173,Aumento
+51,Aortic aneurysm,0.2989507,-0.0114974,Descenso
+52,Drug use disorders,0.297813,1.0682146,Aumento
+53,Interstitial lung disease and pulmonary sarcoidosis,0.2639021,3.2368454,Aumento
+54,Non-rheumatic valvular heart disease,0.2589317,2.2130854,Aumento
+55,"Endocrine, metabolic, blood, and immune disorders",0.2583442,1.4034337,Aumento
+56,Kidney cancer,0.2476116,1.349205,Aumento
+57,Exposure to mechanical forces,0.243978,-1.8845633,Descenso
+58,Typhoid and paratyphoid,0.2429596,-3.2146392,Descenso
+59,Epilepsy,0.2327879,-1.2179813,Descenso
+60,Conflict and terrorism,0.231874,3.2575746,Aumento
+61,Larynx cancer,0.2260599,0.1771476,Aumento
+62,Acute hepatitis,0.225918,-2.662695,Descenso
+63,Foreign body,0.2218385,-1.8306921,Descenso
+64,Adverse effects of medical treatment,0.2173023,-0.0545556,Descenso
+65,"Fire, heat, and hot substances",0.215622,-2.5456084,Descenso
+66,Sexually transmitted infections excluding HIV,0.2128562,-3.0372487,Descenso
+67,Other pharynx cancer,0.2098673,2.2517283,Aumento
+68,Gallbladder and biliary diseases,0.1975796,0.7118269,Aumento
+69,Multiple myeloma,0.1914622,1.2526407,Aumento
+70,Hemoglobinopathies and hemolytic anemias,0.186912,-0.9907632,Descenso
+71,Other neoplasms,0.1839678,1.8390325,Aumento
+72,Pancreatitis,0.181638,0.5030375,Aumento
+73,Vascular intestinal disorders,0.1716876,0.7111251,Aumento
+74,Measles,0.1703471,-13.5057925,Descenso
+75,Other unintentional injuries,0.1692386,-1.5994059,Descenso
+76,Encephalitis,0.165106,-2.2998829,Descenso
+77,Other transport injuries,0.1643303,-0.9912403,Descenso
+78,Whooping cough,0.1640801,-4.4732983,Descenso
+79,Other digestive diseases,0.156006,0.4604541,Aumento
+80,Uterine cancer,0.1523601,0.384008,Aumento
+81,Endocarditis,0.1490573,1.3131089,Aumento
+82,Animal contact,0.1449132,-1.5247583,Descenso
+83,Other unspecified infectious diseases,0.1416918,-1.2119896,Descenso
+84,Bacterial skin diseases,0.1358617,1.5782883,Aumento
+85,Other musculoskeletal disorders,0.1322623,1.2956326,Aumento
+86,Poisonings,0.1293577,-2.2476461,Descenso
+87,Peripheral artery disease,0.1254251,3.2939982,Aumento
+88,Nasopharynx cancer,0.1243158,0.3331598,Aumento
+89,Non-melanoma skin cancer,0.1163586,2.1832816,Aumento
+90,Malignant skin melanoma,0.1102255,0.9297249,Aumento
+91,Invasive Non-typhoidal Salmonella (iNTS),0.1055769,-3.3155552,Descenso
+92,Other neurological disorders,0.096427,0.8422505,Aumento
+93,Environmental heat and cold exposure,0.0953613,8.8792252,Aumento
+94,Other chronic respiratory diseases,0.093208,0.9141886,Aumento
+95,Rheumatoid arthritis,0.0845003,0.6703645,Aumento
+96,"Inguinal, femoral, and abdominal hernia",0.0789295,0.4618889,Aumento
+97,Appendicitis,0.078548,-1.0037634,Descenso
+98,Thyroid cancer,0.0737055,1.6030006,Aumento
+99,Dengue,0.0723339,3.6266847,Aumento
+100,Sudden infant death syndrome,0.0714247,-3.1187378,Descenso
+101,Inflammatory bowel disease,0.069047,0.325674,Aumento
+102,Other nutritional deficiencies,0.0683278,-1.3273952,Descenso
+103,Tetanus,0.0681614,-11.2125959,Descenso
+104,Motor neuron disease,0.060896,1.7184043,Aumento
+105,Hodgkin lymphoma,0.0581974,-1.5509434,Descenso
+106,Mesothelioma,0.0534608,1.6915739,Aumento
+107,Pneumoconiosis,0.0385221,-1.5786505,Descenso
+108,Multiple sclerosis,0.0369203,0.3018483,Aumento
+109,Decubitus ulcer,0.0363475,0.6573373,Aumento
+110,Executions and police conflict,0.0285264,-2.3241329,Descenso
+111,Varicella and herpes zoster,0.0278669,-3.1183622,Descenso
+112,Other neglected tropical diseases,0.0224517,-0.6857005,Descenso
+113,Rabies,0.0208385,-8.199937,Descenso
+114,Acute glomerulonephritis,0.019988,-0.964242,Descenso
+115,Exposure to forces of nature,0.0171651,19.7107156,Aumento
+116,Upper respiratory infections,0.0162867,-7.2411543,Descenso
+117,Schistosomiasis,0.015795,-3.0637965,Descenso
+118,Gynecological diseases,0.0145831,0.0903122,Aumento
+119,Chagas disease,0.0140372,-1.4737055,Descenso
+120,Testicular cancer,0.013695,-0.3345396,Descenso
+121,Leishmaniasis,0.0134563,-10.6656618,Descenso
+122,Yellow fever,0.008554714704,-3.8747964,Descenso
+123,Other skin and subcutaneous diseases,0.007043379768,1.0922179,Aumento
+124,Diphtheria,0.006477768907,-13.5042873,Descenso
+125,Intestinal nematode infections,0.005730082699,-6.8560738,Descenso
+126,Other intestinal infectious diseases,0.002587234796,-6.630907,Descenso
+127,African trypanosomiasis,0.002439333731,-18.1241213,Descenso
+128,Cystic echinococcosis,0.002138606245,-5.1199381,Descenso
+129,Otitis media,0.001694403859,-5.6684523,Descenso
+130,Cysticercosis,0.001339082388,-3.6320894,Descenso
+131,Eating disorders,0.000583562832,0.5354904,Aumento
+132,Zika virus,3.467865475e-05,0,Sin variación
+133,Ebola,1.431924102e-05,0,Sin variación
