@@ -38,7 +38,7 @@ A partir del enunciado (`act2_infovis_v01.docx`) y del dataset `causeofdeath.csv
   9. Ébola y Zika con variación exactamente 0 → mantenidas como "Sin variación".
 - **Nota de interpretación:** la variación es una *tasa anual media 2010–2017*, no la variación total del periodo.
 - **Resultado:** 133 causas (70 en descenso, 61 en aumento y 2 sin variación).
-- **Decisión del usuario:** mantener los nombres de las causas en inglés.
+- **Decisión del usuario:** al principio se mantuvieron los nombres en inglés; después se tradujeron al español (ver apartado 7).
 
 Ficheros: `scripts/limpieza_datos.py`, `data/clean/causas_muerte_2017.csv`, `data/clean/causas_muerte_2017_completo.csv`, `data/INFORME_CALIDAD_DATOS.md`.
 
@@ -61,7 +61,7 @@ Ficheros: `scripts/visualizacion.py`, `figuras/ranking_causas_muerte_top20.{png,
 
 ## 4. Documento final (Word y PDF)
 
-Archivos `entrega/Actividad2_Causas_de_muerte.docx` y `.pdf` (8 páginas), con este contenido:
+Archivos `entrega/Actividad2_Causas_de_muerte.docx` y `.pdf` (7 páginas), con este contenido:
 
 1. Portada.
 2. Introducción y objetivo.
@@ -100,6 +100,13 @@ Ficheros: `scripts/analisis_tendencias.py`, `figuras/mayores_cambios.{png,svg,pd
 Ajustes hechos durante la revisión:
 - Se añadió la URL de origen del dataset.
 - El anexo de IA se pasó a Arial 12 con interlineado 1,5.
+
+## 7. Nombres de las causas en español
+
+- Tabla de correspondencia `data/ref/traduccion_causas.csv` con las 169 causas.
+- El CSV limpio incluye ahora la columna `causa_es` y conserva `causa` (el original en inglés) para la trazabilidad.
+- Las figuras 1 y 2, las tablas y el texto del documento usan los nombres en español.
+- El documento se reajustó y queda en 7 páginas.
 
 ## Pendiente (a completar por el estudiante, marcado en rojo en el documento)
 

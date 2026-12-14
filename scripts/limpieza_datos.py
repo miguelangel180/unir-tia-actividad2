@@ -54,9 +54,15 @@ def estructurar(df: pd.DataFrame) -> pd.DataFrame:
         labels=["Descenso", "Sin variación", "Aumento"],
     ).astype(str)
 
+    # Traducción al español (se conserva también el nombre original).
+    trad = pd.read_csv(RAIZ / "data" / "ref" / "traduccion_causas.csv")
+    ancho = ancho.merge(trad, on="causa", how="left", validate="one_to_one")
+    faltan = ancho.loc[ancho["causa_es"].isna(), "causa"].tolist()
+    assert not faltan, f"Causas sin traducción: {faltan}"
+
     ancho = ancho.sort_values("pct_muertes_2017", ascending=False, kind="stable").reset_index(drop=True)
     ancho.insert(0, "ranking", ancho.index + 1)
-    return ancho[["ranking", "causa", "pct_muertes_2017", "variacion_anual_2010_2017", "tendencia"]]
+    return ancho[["ranking", "causa_es", "causa", "pct_muertes_2017", "variacion_anual_2010_2017", "tendencia"]]
 
 
 def main() -> None:

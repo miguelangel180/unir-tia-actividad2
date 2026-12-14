@@ -59,7 +59,7 @@ def main() -> None:
         ax1.text(v + 0.2, i, f"{es(v, 2)} %", va="center", fontsize=8.5, color=TINTA)
     ax1.set_xlim(0, top["pct_muertes_2017"].max() * 1.15)
     ax1.set_yticks(list(y))
-    ax1.set_yticklabels([f"{r}. {c}" for r, c in zip(top["ranking"], top["causa"])], fontsize=9, color=TINTA)
+    ax1.set_yticklabels([f"{r}. {c}" for r, c in zip(top["ranking"], top["causa_es"])], fontsize=9, color=TINTA)
     ax1.set_title("% del total de muertes en 2017", loc="left", fontsize=10, color=TINTA_2, pad=8)
 
     # Panel 2: variación anual media

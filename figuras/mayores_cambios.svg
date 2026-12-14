@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-14T18:47:29.881560</dc:date>
+    <dc:date>2026-12-14T19:15:05.607228</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -42,7 +42,7 @@ z
      <g id="line2d_1">
       <path d="M 384.802063 537.264 
 L 384.802063 64.944 
-" clip-path="url(#p6b1923fd8c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
@@ -53,7 +53,7 @@ L 384.802063 64.944
      <g id="line2d_3">
       <path d="M 474.551032 537.264 
 L 474.551032 64.944 
-" clip-path="url(#p6b1923fd8c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
@@ -64,7 +64,7 @@ L 474.551032 64.944
      <g id="line2d_5">
       <path d="M 564.3 537.264 
 L 564.3 64.944 
-" clip-path="url(#p6b1923fd8c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
@@ -75,7 +75,7 @@ L 564.3 64.944
      <g id="line2d_7">
       <path d="M 654.048968 537.264 
 L 654.048968 64.944 
-" clip-path="url(#p6b1923fd8c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
@@ -86,7 +86,7 @@ L 654.048968 64.944
      <g id="line2d_9">
       <path d="M 743.797937 537.264 
 L 743.797937 64.944 
-" clip-path="url(#p6b1923fd8c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
@@ -107,25 +107,25 @@ L 743.797937 64.944
     <g id="ytick_2">
      <g id="line2d_12"/>
      <g id="text_8">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="504.180267" transform="rotate(-0 344.98 504.180267)">Other intestinal infectious diseases  (&lt;0,01 % de las muertes, nº 126)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="504.180267" transform="rotate(-0 344.98 504.180267)">Otras enfermedades infecciosas intestinales  (&lt;0,01 % de las muertes, nº 126)</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_13"/>
      <g id="text_9">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="482.211895" transform="rotate(-0 344.98 482.211895)">Intestinal nematode infections  (&lt;0,01 % de las muertes, nº 125)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="482.211895" transform="rotate(-0 344.98 482.211895)">Infecciones por nematodos intestinales  (&lt;0,01 % de las muertes, nº 125)</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_14"/>
      <g id="text_10">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="460.243523" transform="rotate(-0 344.98 460.243523)">Upper respiratory infections  (0,02 % de las muertes, nº 116)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="460.243523" transform="rotate(-0 344.98 460.243523)">Infecciones respiratorias de vías altas  (0,02 % de las muertes, nº 116)</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_15"/>
      <g id="text_11">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="438.275151" transform="rotate(-0 344.98 438.275151)">Rabies  (0,02 % de las muertes, nº 113)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="438.275151" transform="rotate(-0 344.98 438.275151)">Rabia  (0,02 % de las muertes, nº 113)</text>
      </g>
     </g>
     <g id="ytick_6">
@@ -137,67 +137,67 @@ L 743.797937 64.944
     <g id="ytick_7">
      <g id="line2d_17"/>
      <g id="text_13">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="394.338407" transform="rotate(-0 344.98 394.338407)">Tetanus  (0,07 % de las muertes, nº 103)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="394.338407" transform="rotate(-0 344.98 394.338407)">Tétanos  (0,07 % de las muertes, nº 103)</text>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_18"/>
      <g id="text_14">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="372.370035" transform="rotate(-0 344.98 372.370035)">Diphtheria  (&lt;0,01 % de las muertes, nº 124)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="372.370035" transform="rotate(-0 344.98 372.370035)">Difteria  (&lt;0,01 % de las muertes, nº 124)</text>
      </g>
     </g>
     <g id="ytick_9">
      <g id="line2d_19"/>
      <g id="text_15">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="350.401663" transform="rotate(-0 344.98 350.401663)">Measles  (0,17 % de las muertes, nº 74)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="350.401663" transform="rotate(-0 344.98 350.401663)">Sarampión  (0,17 % de las muertes, nº 74)</text>
      </g>
     </g>
     <g id="ytick_10">
      <g id="line2d_20"/>
      <g id="text_16">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="328.433291" transform="rotate(-0 344.98 328.433291)">African trypanosomiasis  (&lt;0,01 % de las muertes, nº 127)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="328.433291" transform="rotate(-0 344.98 328.433291)">Tripanosomiasis africana  (&lt;0,01 % de las muertes, nº 127)</text>
      </g>
     </g>
     <g id="ytick_11">
      <g id="line2d_21"/>
      <g id="text_17">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="284.496547" transform="rotate(-0 344.98 284.496547)">Other pharynx cancer  (0,21 % de las muertes, nº 67)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="284.496547" transform="rotate(-0 344.98 284.496547)">Otros cánceres de faringe  (0,21 % de las muertes, nº 67)</text>
      </g>
     </g>
     <g id="ytick_12">
      <g id="line2d_22"/>
      <g id="text_18">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="262.528174" transform="rotate(-0 344.98 262.528174)">Hypertensive heart disease  (1,65 % de las muertes, nº 15)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="262.528174" transform="rotate(-0 344.98 262.528174)">Cardiopatía hipertensiva  (1,65 % de las muertes, nº 15)</text>
      </g>
     </g>
     <g id="ytick_13">
      <g id="line2d_23"/>
      <g id="text_19">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="240.559802" transform="rotate(-0 344.98 240.559802)">Alzheimer's disease and other dementias  (4,49 % de las muertes, nº 5)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="240.559802" transform="rotate(-0 344.98 240.559802)">Alzhéimer y otras demencias  (4,49 % de las muertes, nº 5)</text>
      </g>
     </g>
     <g id="ytick_14">
      <g id="line2d_24"/>
      <g id="text_20">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="218.59143" transform="rotate(-0 344.98 218.59143)">Atrial fibrillation and flutter  (0,51 % de las muertes, nº 37)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="218.59143" transform="rotate(-0 344.98 218.59143)">Fibrilación y flúter auricular  (0,51 % de las muertes, nº 37)</text>
      </g>
     </g>
     <g id="ytick_15">
      <g id="line2d_25"/>
      <g id="text_21">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="196.623058" transform="rotate(-0 344.98 196.623058)">Interstitial lung disease and pulmonary sarcoidosis  (0,26 % de las muertes, nº 53)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="196.623058" transform="rotate(-0 344.98 196.623058)">Neumopatía intersticial y sarcoidosis pulmonar  (0,26 % de las muertes, nº 53)</text>
      </g>
     </g>
     <g id="ytick_16">
      <g id="line2d_26"/>
      <g id="text_22">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="174.654686" transform="rotate(-0 344.98 174.654686)">Conflict and terrorism  (0,23 % de las muertes, nº 60)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="174.654686" transform="rotate(-0 344.98 174.654686)">Conflictos y terrorismo  (0,23 % de las muertes, nº 60)</text>
      </g>
     </g>
     <g id="ytick_17">
      <g id="line2d_27"/>
      <g id="text_23">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="152.686314" transform="rotate(-0 344.98 152.686314)">Peripheral artery disease  (0,13 % de las muertes, nº 87)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="152.686314" transform="rotate(-0 344.98 152.686314)">Enfermedad arterial periférica  (0,13 % de las muertes, nº 87)</text>
      </g>
     </g>
     <g id="ytick_18">
@@ -209,13 +209,13 @@ L 743.797937 64.944
     <g id="ytick_19">
      <g id="line2d_29"/>
      <g id="text_25">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="108.74957" transform="rotate(-0 344.98 108.74957)">Environmental heat and cold exposure  (0,10 % de las muertes, nº 93)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="108.74957" transform="rotate(-0 344.98 108.74957)">Exposición al calor y al frío extremos  (0,10 % de las muertes, nº 93)</text>
      </g>
     </g>
     <g id="ytick_20">
      <g id="line2d_30"/>
      <g id="text_26">
-      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="86.781198" transform="rotate(-0 344.98 86.781198)">Exposure to forces of nature  (0,02 % de las muertes, nº 115)</text>
+      <text style="font-size: 8.8px; font-family: 'Inter', 'DejaVu Sans'; text-anchor: end; fill: #191919" x="344.98" y="86.781198" transform="rotate(-0 344.98 86.781198)">Exposición a fuerzas de la naturaleza  (0,02 % de las muertes, nº 115)</text>
      </g>
     </g>
    </g>
@@ -225,7 +225,7 @@ L 513.426225 529.355386
 L 513.426225 514.416893 
 L 564.3 514.416893 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 564.3 507.387014 
@@ -233,7 +233,7 @@ L 504.788294 507.387014
 L 504.788294 492.448521 
 L 564.3 492.448521 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 564.3 485.418642 
@@ -241,7 +241,7 @@ L 502.767445 485.418642
 L 502.767445 470.480149 
 L 564.3 470.480149 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 564.3 463.45027 
@@ -249,7 +249,7 @@ L 499.311387 463.45027
 L 499.311387 448.511777 
 L 564.3 448.511777 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 564.3 441.481898 
@@ -257,7 +257,7 @@ L 490.706411 441.481898
 L 490.706411 426.543405 
 L 564.3 426.543405 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 564.3 419.513526 
@@ -265,7 +265,7 @@ L 468.576786 419.513526
 L 468.576786 404.575033 
 L 564.3 404.575033 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 564.3 397.545153 
@@ -273,7 +273,7 @@ L 463.668108 397.545153
 L 463.668108 382.60666 
 L 564.3 382.60666 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 564.3 375.576781 
@@ -281,7 +281,7 @@ L 443.100414 375.576781
 L 443.100414 360.638288 
 L 564.3 360.638288 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 564.3 353.608409 
@@ -289,7 +289,7 @@ L 443.086905 353.608409
 L 443.086905 338.669916 
 L 564.3 338.669916 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 564.3 331.640037 
@@ -297,7 +297,7 @@ L 401.637881 331.640037
 L 401.637881 316.701544 
 L 564.3 316.701544 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #2370cd; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
     <path d="M 564.3 287.703293 
@@ -305,7 +305,7 @@ L 584.509029 287.703293
 L 584.509029 272.7648 
 L 564.3 272.7648 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
     <path d="M 564.3 265.734921 
@@ -313,7 +313,7 @@ L 586.023798 265.734921
 L 586.023798 250.796428 
 L 564.3 250.796428 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
     <path d="M 564.3 243.766549 
@@ -321,7 +321,7 @@ L 586.474575 243.766549
 L 586.474575 228.828056 
 L 564.3 228.828056 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
     <path d="M 564.3 221.798177 
@@ -329,7 +329,7 @@ L 586.812682 221.798177
 L 586.812682 206.859684 
 L 564.3 206.859684 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
     <path d="M 564.3 199.829805 
@@ -337,7 +337,7 @@ L 593.350354 199.829805
 L 593.350354 184.891312 
 L 564.3 184.891312 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
     <path d="M 564.3 177.861433 
@@ -345,7 +345,7 @@ L 593.536396 177.861433
 L 593.536396 162.92294 
 L 564.3 162.92294 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_19">
     <path d="M 564.3 155.89306 
@@ -353,7 +353,7 @@ L 593.863294 155.89306
 L 593.863294 140.954567 
 L 564.3 140.954567 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_20">
     <path d="M 564.3 133.924688 
@@ -361,7 +361,7 @@ L 596.849121 133.924688
 L 596.849121 118.986195 
 L 564.3 118.986195 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_21">
     <path d="M 564.3 111.956316 
@@ -369,7 +369,7 @@ L 643.99013 111.956316
 L 643.99013 97.017823 
 L 564.3 97.017823 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
     <path d="M 564.3 89.987944 
@@ -377,12 +377,12 @@ L 741.201639 89.987944
 L 741.201639 75.049451 
 L 564.3 75.049451 
 z
-" clip-path="url(#p6b1923fd8c)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: #d6453d; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_31">
     <path d="M 564.3 537.264 
 L 564.3 64.944 
-" clip-path="url(#p6b1923fd8c)" style="fill: none; stroke: #9a9a9a; stroke-linecap: square"/>
+" clip-path="url(#pd76dcfe97a)" style="fill: none; stroke: #9a9a9a; stroke-linecap: square"/>
    </g>
    <g id="patch_23">
     <path d="M 348.48 537.264 
@@ -467,7 +467,7 @@ L 780.12 537.264
   </g>
  </g>
  <defs>
-  <clipPath id="p6b1923fd8c">
+  <clipPath id="pd76dcfe97a">
    <rect x="348.48" y="64.944" width="431.64" height="472.32"/>
   </clipPath>
  </defs>

@@ -52,7 +52,7 @@ def main():
                 ha="left" if v > 0 else "right", fontsize=8.5, color=TINTA)
     ax.set_yticks(y)
     ax.set_yticklabels([f"{c}  ({pct(p)} de las muertes, nº {r})" for c, p, r in
-                        zip(sel["causa"], sel["pct_muertes_2017"], sel["ranking"])], fontsize=8.8, color=TINTA)
+                        zip(sel["causa_es"], sel["pct_muertes_2017"], sel["ranking"])], fontsize=8.8, color=TINTA)
     ax.set_ylim(-0.7, 2 * K + 0.8)
     ax.text(-lim, 2 * K + 0.3, "▲ Las 10 que más AUMENTAN", fontsize=10, color=ROJO, fontweight="bold", va="center")
     ax.text(-lim, K, "▼ Las 10 que más DISMINUYEN", fontsize=10, color=AZUL, fontweight="bold", va="center")

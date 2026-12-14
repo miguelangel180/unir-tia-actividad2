@@ -47,15 +47,14 @@ const comprob = [
 const estructura = [
   ['Columna','Tipo','Descripción'],
   ['ranking','entero','Posición según el % de muertes (1 = mayor)'],
-  ['causa','texto','Causa de muerte (nombre original del dataset)'],
+  ['causa_es','texto','Nombre en español (usado en los gráficos)'],
+  ['causa','texto','Nombre original del dataset (inglés)'],
   ['pct_muertes_2017','decimal','% del total de muertes mundiales en 2017'],
-  ['variacion_anual_2010_2017','decimal','Variación anual media del nº de muertes 2010–2017, en %'],
-  ['tendencia','categoría','Aumento / Descenso / Sin variación (según el signo de la variación)'],
+  ['variacion_anual_2010_2017','decimal','Variación anual media de muertes 2010–17, en %'],
+  ['tendencia','categoría','Aumento / Descenso / Sin variación'],
 ];
-const top = [['#','Causa','% muertes 2017','Var. anual','Tendencia']];
-const csv = fs.readFileSync('/home/user/repo/data/clean/causas_muerte_2017.csv','utf8').trim().split('\n').slice(1,11);
-const es = (x,dec,s)=> (s&&x>=0?'+':'') + x.toFixed(dec).replace('.',',').replace('-','−');
-for (const l of csv) { const m = l.match(/^(\d+),("?)(.*)\2,([-\d.e]+),([-\d.e]+),(.*)$/); top.push([m[1], m[3], es(+m[4],2)+' %', es(+m[5],2,true)+' %', m[6]]); }
+const TB = JSON.parse(fs.readFileSync('/tmp/final/tablas.json','utf8'));
+const top = [['#','Causa','% muertes','Var. anual','Tendencia'], ...TB.top];
 
 const children = [
   new Paragraph({spacing:{before:2400, after:240}, alignment:AlignmentType.CENTER, children:[new TextRun({text:'Actividad 2. Laboratorio', bold:true, size:48, color:'1F3864'})]}),
@@ -81,18 +80,15 @@ const children = [
   H2('2.2. Problemas detectados y tratamiento'),
   table([400, 2700, 2800, 3126], problemas),
   P('', {spacing:{after:60}}),
-  P([B('Nota de interpretación. '), T('La medida "Deaths annual % change 2010-2017" es una tasa de variación anual media, no la variación total del periodo. Por ejemplo, el −3,25 % de la tuberculosis significa que sus muertes bajaron de media un 3,25 % cada año. Por ello, en el gráfico se rotula como "variación anual media 2010–2017".')]),
+  P([B('Nota de interpretación. '), T('"Deaths annual % change 2010-2017" es una tasa de variación anual media, no la variación total del periodo (p. ej., tuberculosis: −3,25 % de media cada año). Así se rotula en el gráfico.')]),
   H2('2.3. Estructura final de los datos'),
-  P('El resultado es un fichero en formato estándar (UTF-8, separador coma y punto decimal) con 133 causas, una fila por causa, ordenadas por ranking:'),
-  table([2700, 1200, 5126], estructura),
+  P('El resultado es un fichero en formato estándar (UTF-8, separador coma y punto decimal) con 133 causas, una fila por causa, ordenadas por ranking. Para garantizar que no hay distorsión, se comparó por programa cada valor del fichero final con el original. La diferencia máxima es del orden de 10⁻¹⁵, que corresponde al redondeo de la aritmética de coma flotante.'),
+  table([2600, 1100, 5326], estructura),
   P('', {spacing:{after:60}}),
   P('De las 133 causas, 70 están en descenso, 61 en aumento y 2 sin variación. Las diez primeras del ranking son:'),
-  table([500, 4126, 1600, 1400, 1400], top),
-  P('', {spacing:{after:60}}),
-  P('Para garantizar que no hay distorsión, se comparó por programa cada valor del fichero final con el original. La diferencia máxima es del orden de 10⁻¹⁵, que corresponde al redondeo de la aritmética de coma flotante.'),
+  table([500, 4676, 1450, 1200, 1200], top),
 
-  new Paragraph({children:[new PageBreak()]}),
-  H1('3. Visualización propuesta'),
+  new Paragraph({heading: HeadingLevel.HEADING_1, pageBreakBefore:true, children:[new TextRun('3. Visualización propuesta')]}),
   new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:120}, children:[new ImageRun({type:'png', data:img, transformation:{width:601, height:459}, altText:{title:'Ranking', description:'Las 20 principales causas de muerte en 2017 y su variación anual media 2010-2017', name:'grafico'}})]}),
   new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:240}, children:[new TextRun({text:'Figura 1. Las 20 principales causas de muerte en el mundo (2017) y su tendencia 2010–2017.', italics:true, size:18, color:'595959'})]}),
   H2('3.1. Decisiones de diseño'),
@@ -101,7 +97,7 @@ const children = [
   LI([B('La variación se muestra como barra divergente desde 0. '), T('Las barras hacia la derecha indican aumento y las barras hacia la izquierda, descenso. Se entiende de un vistazo sin necesidad de leer cifras.')]),
   LI([B('Un único código de color con doble codificación. '), T('El rojo indica aumento y el azul, descenso, en los dos paneles. Además, cada etiqueta lleva ▲ o ▼ y el signo, para que el gráfico se pueda leer sin depender del color (daltonismo o impresión en blanco y negro). La paleta se ha validado para las distintas formas de daltonismo.')]),
   LI([B('Top 20 en lugar de las 133 causas. '), T('Las 20 primeras suman el 73,1 % de las muertes. Representarlas todas sobrecargaría el gráfico con barras casi invisibles. Una nota al pie indica que las 113 restantes suman el 26,9 %, de modo que no se oculta información.')]),
-  LI([B('Etiquetas directas y elementos mínimos. '), T('Cada barra muestra su valor exacto (dos decimales, para que no aparezcan empates falsos en el ranking). La rejilla es tenue y no hay adornos.')]),
+  LI([B('Etiquetas directas y elementos mínimos. '), T('Los nombres de las causas se han traducido al español mediante una tabla de correspondencia (data/ref/traduccion_causas.csv) que cubre las 169 causas. Cada barra muestra su valor exacto (dos decimales, para que no aparezcan empates falsos en el ranking). La rejilla es tenue y no hay adornos.')]),
   H2('3.2. Lectura del gráfico'),
   LI('Las enfermedades cardiovasculares dominan el ranking: la cardiopatía isquémica (15,96 %) y el ictus (11,02 %) causan juntos más de una de cada cuatro muertes.'),
   LI('Entre las 20 primeras causas, 8 están en aumento y 12 en descenso. Las que más crecen están ligadas al envejecimiento y al estilo de vida: alzhéimer y otras demencias (+2,47 % anual), cardiopatía hipertensiva (+2,42 %) y enfermedad renal crónica (+1,74 %).'),
@@ -115,31 +111,19 @@ const children = [
   LI([B('Mayores descensos. '), T('Corresponden a enfermedades infecciosas prevenibles o tratables: tripanosomiasis africana (−18,12 %), sarampión (−13,51 %), difteria (−13,50 %), tétanos (−11,21 %) y leishmaniasis (−10,67 %). Tres de ellas se previenen con vacunas, lo que es coherente con el efecto de los programas de vacunación y control.')]),
   LI([B('Cautela en la interpretación. '), T('Casi todas estas causas representan menos del 0,3 % de las muertes. Sobre una base tan pequeña, una tasa alta no implica muchas más muertes, y en el caso de los desastres naturales depende mucho de los eventos de cada año. Por eso también se analizan las causas con más peso.')]),
   P('Si se consideran solo las causas que suponen al menos el 1 % de las muertes, el patrón es más claro y tiene más impacto:', {spacing:{before:120, after:120}}),
-  table([1500, 4126, 1700, 1700], [
-  ['Tendencia','Causa','% muertes 2017','Var. anual'],
-  ['▲ Aumento','Alzheimer\'s disease and other dementias','4,49 %','+2,47 %'],
-  ['▲ Aumento','Hypertensive heart disease','1,65 %','+2,42 %'],
-  ['▲ Aumento','Chronic kidney disease','2,20 %','+1,74 %'],
-  ['▲ Aumento','Tracheal, bronchus, and lung cancer','3,37 %','+0,95 %'],
-  ['▲ Aumento','Colon and rectum cancer','1,60 %','+0,93 %'],
-  ['▼ Descenso','HIV/AIDS','1,71 %','−4,57 %'],
-  ['▼ Descenso','Malaria','1,11 %','−4,52 %'],
-  ['▼ Descenso','Neonatal disorders','3,19 %','−3,36 %'],
-  ['▼ Descenso','Tuberculosis','2,12 %','−3,25 %'],
-  ['▼ Descenso','Congenital birth defects','1,05 %','−2,55 %'],
-]),
+  table([1500, 4126, 1700, 1700], [['Tendencia','Causa','% muertes 2017','Var. anual'], ...TB.relev]),
   P('', {spacing:{after:60}}),
   P('Las causas relevantes que crecen son enfermedades crónicas ligadas al envejecimiento y al estilo de vida: demencias, hipertensión, enfermedad renal y cánceres. Las que más bajan son infecciosas, maternas y neonatales: VIH/sida, malaria, trastornos neonatales y tuberculosis. Este patrón es coherente con la llamada transición epidemiológica: a medida que se controlan las infecciones y aumenta la esperanza de vida, las enfermedades crónicas ganan peso como causa de muerte.'),
 
   H1('4. Conclusiones'),
   P('El dataset original tenía un contenido íntegro, pero su formato (coma decimal, separador punto y coma, notación científica y estructura larga) era una fuente real de distorsión al importarlo en herramientas de visualización. Con un tratamiento explícito y verificado se obtuvo una tabla con una fila por causa, lista para visualizar y fiel a los valores originales. La visualización propuesta responde a las dos preguntas del enunciado en una sola figura: qué causas provocan más muertes (longitud y orden de las barras) y cuál es su evolución (dirección y color de la variación), sin sobrecargar al lector. El análisis complementario muestra que las causas infecciosas retroceden y las enfermedades crónicas y asociadas a la edad avanzan, mientras que los cambios porcentuales más extremos se concentran en causas con muy poco peso en el total.'),
 
-  new Paragraph({children:[new PageBreak()]}),
-  H1('Anexo. Declaración de uso de IA generativa'),
+  new Paragraph({heading: HeadingLevel.HEADING_1, pageBreakBefore:true, children:[new TextRun('Anexo. Declaración de uso de IA generativa')]}),
+
   H2('1. Definición del problema y papel de la IA'),
   PA('La actividad consistía en preparar el dataset causeofdeath.csv y diseñar una visualización del ranking de causas de muerte y de su tendencia sin distorsionar los valores. He utilizado Claude (Anthropic, modelo Opus 5.5) como asistente en tres tareas: (a) revisar la calidad de los datos y detectar problemas de formato, (b) escribir el código en Python (pandas y matplotlib) para limpiar los datos y generar el gráfico, y (c) redactar una primera versión de este documento.'),
   H2('2. Integración de la IA en el trabajo final'),
-  PA('El trabajo se hizo por fases, siguiendo el orden del enunciado. La IA detectó que el contenido era coherente, pero que el formato del CSV (separador «;», coma decimal, notación científica, BOM y formato largo) podía distorsionar la visualización. Sobre su propuesta se tomaron varias decisiones: excluir las 36 causas sin muertes, mantener los nombres originales en inglés, rotular la variación como tasa anual media, limitar el gráfico a las 20 primeras causas indicando cuánto suman las restantes y separar las dos medidas en paneles con escalas propias. Los valores representados se contrastaron con el fichero original y la IA no aportó fuentes externas: todos los datos proceden del dataset de la asignatura.'),
+  PA('El trabajo se hizo por fases, siguiendo el orden del enunciado. La IA detectó que el contenido era coherente, pero que el formato del CSV (separador «;», coma decimal, notación científica, BOM y formato largo) podía distorsionar la visualización. Sobre su propuesta se tomaron varias decisiones: excluir las 36 causas sin muertes, traducir al español los nombres de las causas conservando el original para trazabilidad, rotular la variación como tasa anual media, limitar el gráfico a las 20 primeras causas indicando cuánto suman las restantes y separar las dos medidas en paneles con escalas propias. Los valores representados se contrastaron con el fichero original y la IA no aportó fuentes externas: todos los datos proceden del dataset de la asignatura.'),
   PA([new TextRun({size:24, text:'[Completa aquí con tu propia valoración crítica: qué aportó la IA, qué limitaciones viste y qué cambiarías.]', color:'C00000'})]),
   H2('3. Evidencia del proceso de uso de la IA'),
   PA([T12('Enlace a la conversación completa: '), new TextRun({size:24, text:'[PEGAR ENLACE O CAPTURAS DE PANTALLA]', color:'C00000'})]),

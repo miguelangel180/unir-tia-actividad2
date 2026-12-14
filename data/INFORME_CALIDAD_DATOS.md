@@ -44,7 +44,7 @@ rotularse como "variación anual media 2010–2017" para no distorsionar el mens
 ## Ficheros resultantes
 
 - `data/clean/causas_muerte_2017.csv`: 133 causas con muertes, ordenadas por ranking.
-  Columnas: `ranking, causa, pct_muertes_2017, variacion_anual_2010_2017, tendencia`.
+  Columnas: `ranking, causa_es, causa, pct_muertes_2017, variacion_anual_2010_2017, tendencia` (`causa_es` = nombre en español, `causa` = original).
   Tendencia: 70 en descenso, 61 en aumento, 2 sin variación.
 - `data/clean/causas_muerte_2017_completo.csv`: las 169 causas, por si se quiere justificar la exclusión.
 - `scripts/limpieza_datos.py`: script reproducible que valida y genera ambos ficheros
