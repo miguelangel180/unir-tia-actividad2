@@ -17,6 +17,7 @@ function table(widths, rows) {
 }
 const W = 9026; // A4 con márgenes de 2,54 cm
 const img = fs.readFileSync('/home/user/repo/figuras/ranking_causas_muerte_top20.png');
+const img2 = fs.readFileSync('/home/user/repo/figuras/mayores_cambios.png');
 
 const problemas = [
   ['#','Problema detectado','Riesgo','Tratamiento aplicado'],
@@ -65,7 +66,7 @@ const children = [
   H1('1. Introducción y objetivo'),
   P('El dataset causeofdeath.csv recoge, a nivel mundial y para el año 2017, el porcentaje de muertes atribuido a cada causa de fallecimiento y la variación porcentual anual del número de muertes por cada causa entre 2010 y 2017. La actividad pide dos tareas:'),
   LI([B('Estructurar y preparar los datos'), T(' para su visualización (apartado 2).')]),
-  LI([B('Elaborar una visualización'), T(' que permita identificar el ranking de causas por porcentaje de muertes y si cada causa está en aumento o en descenso (apartado 3).')]),
+  LI([B('Elaborar una visualización'), T(' que permita identificar el ranking de causas por porcentaje de muertes y si cada causa está en aumento o en descenso (apartado 3). Como valor añadido, se incluye un análisis de las causas que más aumentan y disminuyen (apartado 3.3).')]),
   P('El enunciado insiste en que la visualización no represente datos distorsionados. Por eso todo el tratamiento se ha hecho con un script reproducible en Python (pandas) que valida los datos en cada paso. El código está disponible en el repositorio github.com/miguelangel180/unir-tia-actividad2.'),
 
   H1('2. Estructuración y preparación de los datos'),
@@ -103,8 +104,32 @@ const children = [
   LI('Entre las 20 primeras causas, 8 están en aumento y 12 en descenso. Las que más crecen están ligadas al envejecimiento y al estilo de vida: alzhéimer y otras demencias (+2,47 % anual), cardiopatía hipertensiva (+2,42 %) y enfermedad renal crónica (+1,74 %).'),
   LI('Las mayores reducciones corresponden a enfermedades infecciosas y neonatales: VIH/sida (−4,57 % anual), trastornos neonatales (−3,36 %) y tuberculosis (−3,25 %).'),
 
+  H2('3.3. Análisis complementario: causas que más aumentan y más disminuyen'),
+  P('Como complemento al ranking, se ha analizado qué causas han cambiado más entre 2010 y 2017, considerando las 133 causas con muertes. En conjunto, 70 causas están en descenso y suman el 53,9 % de las muertes, y 61 están en aumento y suman el 46,1 %.'),
+  new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:120}, children:[new ImageRun({type:'png', data:img2, transformation:{width:601, height:448}, altText:{title:'Mayores cambios', description:'Las 10 causas que más aumentan y las 10 que más disminuyen 2010-2017', name:'grafico2'}})]}),
+  new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:240}, children:[new TextRun({text:'Figura 2. Las 10 causas de muerte que más aumentan y las 10 que más disminuyen (variación anual media 2010–2017).', italics:true, size:18, color:'595959'})]}),
+  LI([B('Mayores aumentos. '), T('Destacan la exposición a fuerzas de la naturaleza (+19,71 % anual), la exposición al calor y al frío extremos (+8,88 %), el dengue (+3,63 %) y los conflictos y el terrorismo (+3,26 %). Son causas ligadas al clima, al entorno y a la violencia.')]),
+  LI([B('Mayores descensos. '), T('Corresponden a enfermedades infecciosas prevenibles o tratables: tripanosomiasis africana (−18,12 %), sarampión (−13,51 %), difteria (−13,50 %), tétanos (−11,21 %) y leishmaniasis (−10,67 %). Tres de ellas se previenen con vacunas, lo que es coherente con el efecto de los programas de vacunación y control.')]),
+  LI([B('Cautela en la interpretación. '), T('Casi todas estas causas representan menos del 0,3 % de las muertes. Sobre una base tan pequeña, una tasa alta no implica muchas más muertes, y en el caso de los desastres naturales depende mucho de los eventos de cada año. Por eso también se analizan las causas con más peso.')]),
+  P('Si se consideran solo las causas que suponen al menos el 1 % de las muertes, el patrón es más claro y tiene más impacto:', {spacing:{before:120, after:120}}),
+  table([1500, 4126, 1700, 1700], [
+  ['Tendencia','Causa','% muertes 2017','Var. anual'],
+  ['▲ Aumento','Alzheimer\'s disease and other dementias','4,49 %','+2,47 %'],
+  ['▲ Aumento','Hypertensive heart disease','1,65 %','+2,42 %'],
+  ['▲ Aumento','Chronic kidney disease','2,20 %','+1,74 %'],
+  ['▲ Aumento','Tracheal, bronchus, and lung cancer','3,37 %','+0,95 %'],
+  ['▲ Aumento','Colon and rectum cancer','1,60 %','+0,93 %'],
+  ['▼ Descenso','HIV/AIDS','1,71 %','−4,57 %'],
+  ['▼ Descenso','Malaria','1,11 %','−4,52 %'],
+  ['▼ Descenso','Neonatal disorders','3,19 %','−3,36 %'],
+  ['▼ Descenso','Tuberculosis','2,12 %','−3,25 %'],
+  ['▼ Descenso','Congenital birth defects','1,05 %','−2,55 %'],
+]),
+  P('', {spacing:{after:60}}),
+  P('Las causas relevantes que crecen son enfermedades crónicas ligadas al envejecimiento y al estilo de vida: demencias, hipertensión, enfermedad renal y cánceres. Las que más bajan son infecciosas, maternas y neonatales: VIH/sida, malaria, trastornos neonatales y tuberculosis. Este patrón es coherente con la llamada transición epidemiológica: a medida que se controlan las infecciones y aumenta la esperanza de vida, las enfermedades crónicas ganan peso como causa de muerte.'),
+
   H1('4. Conclusiones'),
-  P('El dataset original tenía un contenido íntegro, pero su formato (coma decimal, separador punto y coma, notación científica y estructura larga) era una fuente real de distorsión al importarlo en herramientas de visualización. Con un tratamiento explícito y verificado se obtuvo una tabla con una fila por causa, lista para visualizar y fiel a los valores originales. La visualización propuesta responde a las dos preguntas del enunciado en una sola figura: qué causas provocan más muertes (longitud y orden de las barras) y cuál es su evolución (dirección y color de la variación), sin sobrecargar al lector.'),
+  P('El dataset original tenía un contenido íntegro, pero su formato (coma decimal, separador punto y coma, notación científica y estructura larga) era una fuente real de distorsión al importarlo en herramientas de visualización. Con un tratamiento explícito y verificado se obtuvo una tabla con una fila por causa, lista para visualizar y fiel a los valores originales. La visualización propuesta responde a las dos preguntas del enunciado en una sola figura: qué causas provocan más muertes (longitud y orden de las barras) y cuál es su evolución (dirección y color de la variación), sin sobrecargar al lector. El análisis complementario muestra que las causas infecciosas retroceden y las enfermedades crónicas y asociadas a la edad avanzan, mientras que los cambios porcentuales más extremos se concentran en causas con muy poco peso en el total.'),
 
   new Paragraph({children:[new PageBreak()]}),
   H1('Anexo. Declaración de uso de IA generativa'),

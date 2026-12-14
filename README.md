@@ -7,3 +7,4 @@
 - `scripts/visualizacion.py`: genera el gráfico del ranking y la tendencia (`python scripts/visualizacion.py 20`)
 - `figuras/`: gráfico final en PNG, SVG y PDF
 - `entrega/`: documento final (Word y PDF)
+- `scripts/analisis_tendencias.py`: análisis extra de las causas que más aumentan y disminuyen
